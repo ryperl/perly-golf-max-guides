@@ -4,6 +4,8 @@ Short walkthroughs for golfers using [Perly Golf Max](https://github.com/ryperl/
 
 **Open the site: <https://ryperl.github.io/perly-golf-max-guides/>**
 
+The app itself is at <https://dev.perlygolf.com>. Every page links to it from the top navigation.
+
 | Guide | Folder |
 | --- | --- |
 | Set up a Quick round (slides) | `quick-start/` |

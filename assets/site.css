@@ -36,6 +36,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offs
 .phone img{display:block;width:100%}
 .go{display:inline-flex;align-items:center;min-height:54px;padding:10px 28px;border-radius:99px;background:var(--lime);color:var(--ink);font-weight:750;text-decoration:none}
 .go:hover{background:#d6f78c}
+.go.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.gos{display:flex;flex-wrap:wrap;gap:12px}
+.go.ghost:hover{background:rgba(255,255,255,.1)}
 
 section{padding-top:64px;padding-bottom:64px}
 section+section{padding-top:0}
