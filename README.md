@@ -8,6 +8,8 @@ Short walkthroughs for golfers using [Perly Golf Max](https://github.com/ryperl/
 | --- | --- |
 | Set up a Quick round (slides) | `quick-start/` |
 | Add the app to your phone | `home-screen/` |
+| One page per game, plus full handicap or strokes off low | `games/` |
+| Dots specials presets and game templates | `presets/` |
 
 ## Add a guide
 
