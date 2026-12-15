@@ -23,6 +23,8 @@ There is no build step. GitHub Pages serves the `main` branch as it is.
    belongs there.
 3. To link to one slide, add its id: `quick-start/#/teams`. To open the game
    finder on a game: `quick-start/?game=Wolf#/games`.
+4. After changing `assets/site.css` or `assets/menu.js`, raise the `?v=` number
+   on its links in every page so phones load the new copy.
 
 ## Rules
 
